@@ -1,16 +1,68 @@
-## Hi there 👋
+Hi, I'm Muhammed Olorunyomi Abdullahi 👋
 
-<!--
-**wisdomxxx3/wisdomxxx3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Technology Entrepreneur | Founder
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Software Engineer, technology entrepreneur, and founder passionate about building digital solutions that solve real-world problems.
+
+I enjoy exploring emerging technologies, developing practical applications, and transforming innovative ideas into useful products.
+
+🚀 About Me
+
+- 💻 Building my journey in Software Engineering.
+- 🌐 Interested in Web Development and Mobile Application Development.
+- 🤖 Exploring Artificial Intelligence and Automation.
+- 🏢 Founder of Novastra Technologies.
+- ♻️ Building technology solutions for ScrapSmart.
+- ⚙️ Exploring digital innovation for Amucon Engineering.
+- 📚 Continuously learning, experimenting, and improving.
+
+🛠️ Technologies & Areas of Interest
+
+- HTML & CSS
+- JavaScript
+- Python
+- Git & GitHub
+- Web Development
+- Mobile App Development
+- Artificial Intelligence
+- Software Engineering
+
+💡 Projects & Ventures
+
+1. Novastra Technologies
+
+Innovating the Digital Future.
+
+Exploring software development, digital solutions, business automation, and technology innovation.
+
+2. ScrapSmart
+
+Turning Waste into Value.
+
+Developing technology-driven solutions for waste collection, recycling, and material management.
+
+3. Amucon Engineering
+
+Building With Precision, Delivering With Integrity.
+
+Exploring engineering solutions, digital procurement, and e-commerce technology.
+
+🎯 My Goals
+
+- Develop strong software engineering skills.
+- Build useful and scalable applications.
+- Contribute to open-source projects.
+- Explore AI-powered solutions.
+- Build technology products that create meaningful impact.
+
+🤝 Let's Connect
+
+I'm open to learning opportunities, collaborations, networking, and conversations around technology and innovation.
+
+Building Businesses. Shaping Futures.
+
+---
+
+Learning, Building, Innovating.
